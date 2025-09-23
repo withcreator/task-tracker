@@ -11,11 +11,12 @@ class TasksScreenCupertino extends StatelessWidget {
       child: SafeArea(
         child: Stack(
           children: [
-            Align(
+           
+            TasksListWidget(),
+             Align(
               alignment: AlignmentGeometry.bottomCenter,
               child: NewTaskTextInput(),
             ),
-            TasksListWidget()
           ],
         ),
       ),
