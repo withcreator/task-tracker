@@ -31,7 +31,6 @@ class TasksBloc extends Bloc<TasksEvent, TasksState> {
       String newKey = '${event.title}-${DateTime.now().toIso8601String()}';
       Task newTask = Task(id: newKey, title: event.title);
       updatedTasksList[newKey] = newTask;
-      print(newTask.title);
       emit(state.copyWith(tasks: updatedTasksList));
     });
   }

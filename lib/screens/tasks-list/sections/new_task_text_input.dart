@@ -56,10 +56,13 @@ class _NewTaskTextInputState extends State<NewTaskTextInput> {
             ),
             child: CupertinoButton(
               onPressed: () {
+                if(textController.text.isNotEmpty){
                 context.read<TasksBloc>().add(
                   AddNewTask(title: textController.text),
                 );
                 textController.text = '';
+                }else{
+                }
               },
               child: Icon(
                 CupertinoIcons.add,
