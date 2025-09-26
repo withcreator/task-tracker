@@ -23,7 +23,6 @@ class _TasksListWidgetState extends State<TasksListWidget> {
         for (String key in state.tasksList.keys) {
           keys.add(key);
         }
-        print(keys);
         return ListView(
           children: List.generate(state.tasksList.entries.length, (index) {
             return TaskWidget(task: state.tasksList[keys[index]]!);
